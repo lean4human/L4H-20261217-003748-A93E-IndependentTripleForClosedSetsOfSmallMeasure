@@ -1,3 +1,19 @@
+# An independent triple for closed sets of small measure
+
+## Original statement
+
+Must there exist a set $T\subseteq\mathbb{R}$ of exactly three points such that for every pair of distinct points $x,y\in T$, both $x\notin A_y$ and $y\notin A_x$?
+
+## Source or original work
+
+Paul Erdős, Some unsolved problems (1961), p. 243, Problem II.9, closed-set question. Compare Erdős and Hajnal (1971), Problem 38(B).
+
+## Definitions and assumptions
+
+For every $x\in\mathbb{R}$, let $A_x\subseteq\mathbb{R}$ be closed with Lebesgue measure $m(A_x)<1$.
+
+[Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
+
 # Lean4Human Proof Workspace
 
 **English** · [简体中文](#简体中文)
