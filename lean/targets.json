@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-003748-A93E-IndependentTripleForClosedSetsOfSmallMeasure",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "742452b335159477464fc2cad935cfd88608e669c73667ea682af3d24fba1e2b",
+      "source": {
+        "revision": "2cbf1a8f8f8aa2c24f837b4f783271b229c83235",
+        "path": "README.md",
+        "sha256": "82b91df30f55ef15fdd0dc56ab800c2aeccba7fc09a651c261322916a737d3ff",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Erdős (1961), p. 243, Problem II.9, second paragraph, closing sentence on an independent triplet for closed images of measure strictly less than one.",
+        "prior_credit": "Erdős credits S. Gładysz with the independent pair. Ludomir Newelski, Janusz Pawlikowski, and Witold Seredyński proved the existence of an infinite independent set for the closed case in 1987. Any three points of that set answer the original question affirmatively."
+      },
+      "reading": {
+        "en": {
+          "statement": "Must there exist a set $T\\subseteq\\mathbb{R}$ of exactly three points such that for every pair of distinct points $x,y\\in T$, both $x\\notin A_y$ and $y\\notin A_x$?",
+          "title": "An independent triple for closed sets of small measure",
+          "value": "The target expresses the original three-point question and is directly implied by the unconditional infinite free-set theorem for closed images."
+        },
+        "zh": {
+          "statement": "是否一定存在恰含三个点的集合 $T\\subseteq\\mathbb{R}$，使得对 $T$ 中任意两个不同的点 $x,y$，同时有 $x\\notin A_y$ 和 $y\\notin A_x$？",
+          "title": "小测度闭集族中的独立三元组",
+          "value": "目标对应原文的三个点提问。对闭像集成立的无条件无限自由集定理直接蕴含这个命题。"
+        }
+      }
+    }
+  }
 }
